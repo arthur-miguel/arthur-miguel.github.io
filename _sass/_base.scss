@@ -578,6 +578,16 @@ footer.sticky-bottom {
 }
 
 .post-title {
+  // short orange rule under page titles
+  &::after {
+    content: "";
+    display: block;
+    width: 3rem;
+    height: 3px;
+    margin-top: 0.6rem;
+    background-color: var(--global-accent-color);
+  }
+
   mjx-container[jax="CHTML"][display="true"] {
     display: unset;
   }

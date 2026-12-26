@@ -1,13 +1,13 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1200 900" role="img" aria-label="Drawing of a box with its four top corners detected and a coordinate frame">
-<rect width="1200" height="900" fill="#eef2f6"/>
-<g stroke="#33475b" stroke-width="10" stroke-linejoin="round">
+<rect width="1200" height="900" fill="#e9f1f2"/>
+<g stroke="#2f4f51" stroke-width="10" stroke-linejoin="round">
 <path d="M300 420 620 290 920 400 600 550Z" fill="#fff"/>
-<path d="M300 420V640L600 790V550Z" fill="#c9d5e1"/>
-<path d="M600 550V790L920 620V400Z" fill="#dde5ec"/>
+<path d="M300 420V640L600 790V550Z" fill="#aacbcd"/>
+<path d="M600 550V790L920 620V400Z" fill="#c7ddde"/>
 </g>
 <g stroke-width="12" stroke-linecap="round" fill="none">
-<path d="M610 415 760 468" stroke="#c2410c"/><path d="M610 415 470 472" stroke="#2f7d4f"/><path d="M610 415V230" stroke="#1d4ed8"/>
+<path d="M610 415 760 468" stroke="#b8561b"/><path d="M610 415 470 472" stroke="#609da0"/><path d="M610 415V230" stroke="#2f4f51"/>
 </g>
-<g fill="#c2410c" stroke="#fff" stroke-width="6"><circle cx="300" cy="420" r="20"/><circle cx="620" cy="290" r="20"/><circle cx="920" cy="400" r="20"/><circle cx="600" cy="550" r="20"/></g>
-<g fill="none" stroke="#33475b" stroke-width="8" stroke-linecap="round"><path d="M200 330V230H300M1000 230h-100M1000 230v100M200 700v100h100M1000 700v100H900" opacity=".55"/><path d="M1000 230H900" opacity=".55"/></g>
+<g fill="#ed7d31" stroke="#fff" stroke-width="6"><circle cx="300" cy="420" r="20"/><circle cx="620" cy="290" r="20"/><circle cx="920" cy="400" r="20"/><circle cx="600" cy="550" r="20"/></g>
+<g fill="none" stroke="#2f4f51" stroke-width="8" stroke-linecap="round"><path d="M200 330V230H300M1000 230h-100M1000 230v100M200 700v100h100M1000 700v100H900" opacity=".55"/><path d="M1000 230H900" opacity=".55"/></g>
 </svg>

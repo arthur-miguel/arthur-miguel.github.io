@@ -11,7 +11,7 @@ I have been a lecturer at UFSC since July 2025. Each course has 54 class hours, 
 
 ## Intelligent Systems
 
-EMB5651 · Mechatronics Engineering · Python · 2027/1 (upcoming)
+EMB5651
 
 An introduction to artificial intelligence for engineers, from search algorithms to machine learning. Students implement the methods in Python during class.
 
@@ -21,7 +21,7 @@ An introduction to artificial intelligence for engineers, from search algorithms
 
 ## Programming III
 
-EMB5631 · Transportation and Logistics Engineering · C++ · 2027/1 (upcoming)
+EMB5631
 
 Object-oriented programming in C++. The course ends with a group project: a complete, documented application or library.
 
@@ -31,7 +31,7 @@ Object-oriented programming in C++. The course ends with a group project: a comp
 
 ## Programming II
 
-EMB5649 · Transportation and Logistics Engineering · C · 2027/1 (upcoming)
+EMB5649
 
 Data structures and algorithms in C, with practice in virtual programming labs.
 
@@ -41,7 +41,7 @@ Data structures and algorithms in C, with practice in virtual programming labs.
 
 ## Operating Systems
 
-EMB5632 · Mechatronics Engineering · 2026/2 · with Prof. Ricardo José Pfitscher
+EMB5632
 
 How an operating system manages the hardware and the programs that run on it, with examples from Linux.
 
@@ -51,7 +51,7 @@ How an operating system manages the hardware and the programs that run on it, wi
 
 ## Graphs and Networks
 
-EMB5938 · Transportation and Logistics Engineering · 2025/2
+EMB5938
 
 Modeling real problems as graphs and choosing the right algorithm to solve them.
 
